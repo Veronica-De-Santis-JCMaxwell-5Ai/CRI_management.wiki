@@ -1,1 +1,1 @@
-Welcome to the CRI_management wiki!
+Welcome to the CRI management wiki!
